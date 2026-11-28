@@ -10,6 +10,7 @@ Student at Assiut University, Egypt. Learning cybersecurity with a focus on SOC 
 
 **Projects**
 - Meshwar - Android app for drivers (Kotlin, Firebase)
+- Baqiyat - Android app: Quran, morning and evening athkar, and duas. No ads, no tracking, works fully offline
 
 **Goals**
 - SOC analyst internship
