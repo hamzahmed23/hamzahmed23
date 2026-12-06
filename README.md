@@ -9,6 +9,7 @@ Student at Assiut University, Egypt. Learning cybersecurity with a focus on SOC 
 - Next up: TryHackMe SOC path, CyberTalents CTFs
 
 **Projects**
+- Apex Horizon - 3D racing game for Windows: three cars, four tracks, day/dusk/night, fully offline with no browser (installer in Releases)
 - Khod Balak - Arabic scam-signal app with local message checks, optional AI, live DNS/RDAP domain checks and an Android shell
 - X El-Khalat - one-page Arabic ordering site for a Diroot juice shop: full menu, cart that sends orders to WhatsApp, installable (Vercel)
 - Motion showcase - anime-themed site with live animation demos and links to the real projects (GitHub Pages)
